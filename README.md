@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Senior in Computer Science specializing in Full-Stack Web Development 
+I'm a recent graduate from the University of Illinois who studied Computer Science specializing in Full-Stack Web Development 
 
 
 ## 🌐 Socials:
